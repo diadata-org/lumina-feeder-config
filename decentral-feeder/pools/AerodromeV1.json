@@ -1,0 +1,82 @@
+{
+    "Pools": [
+        {
+            "ForeignName": "VIRTUAL-WETH",
+            "Address": "0x21594b992f68495dd28d605834b58889d0a727c7",
+            "Order": "0",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "WETH-AERO",
+            "Address": "0x7f670f78B17dEC44d5Ef68a48740b6f8849cc2e6",
+            "Order": "1",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "USDC-AERO",
+            "Address": "0x6cdcb1c4a4d1c3c6d054b27ac5b77e89eafb971d",
+            "Order": "1",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "WETH-VVV",
+            "Address": "0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce",
+            "Order": "1",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "USDC-NOCK",
+            "Address": "0x85f1aa3a70fedd1c52705c15baed143e675cd626",
+            "Order": "1",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "MAVIA-WETH",
+            "Address": "0xc90e88d30b99442b6994915f3b146ce3d55982d9",
+            "Order": "0",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "KTA-WETH",
+            "Address": "0xd9edc75a3a797ec92ca370f19051babebfb2edee",
+            "Order": "0",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "KLIMA-WETH",
+            "Address": "0xb37642e87613d8569fd8ec80888ea6c63684e79e",
+            "Order": "0",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "FAI-WETH",
+            "Address": "0x5447f7fe76894d98753a0a6d69b9cb840037c13d",
+            "Order": "0",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "KVCM-USDC",
+            "Address": "0x5c0d76fab1822bdeb47308ed6028231761ed723e",
+            "Order": "0",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "KVCM-WETH",
+            "Address": "0x5e710Fe3C079182a6a2be9cA3c200317d6C34A5D",
+            "Order": "0",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "USDC-KLIMA",
+            "Address": "0x958682ec6282bc7e939fa8ba9397805c214c3a09",
+            "Order": "1",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "OGN-SUPEROETHB",
+            "Address": "0x6FB655476fDCFB9712dD200308D941A1c6D1119e",
+            "Order": "1",
+            "WatchDogDelay": 3600
+        }
+    ]
+}

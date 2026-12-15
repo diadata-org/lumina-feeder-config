@@ -1,0 +1,28 @@
+{
+    "Pools": [
+        {
+            "ForeignName": "USDT-satUSD",
+            "Address": "0xac0fe1c4126e4a9b644adfc1303827e3bb5dddf3",
+            "Order": "1",
+            "WatchDogDelay": 300
+        },
+        {
+            "ForeignName": "USDT-WBNB",
+            "Address": "0x36696169C63e42cd08ce11f5deeBbCeBae652050",
+            "Order": "1",
+            "WatchDogDelay": 300
+        },
+        {
+            "ForeignName": "USDT-WBNB",
+            "Address": "0xf2688Fb5B81049DFB7703aDa5e770543770612C4",
+            "Order": "1",
+            "WatchDogDelay": 300
+        },
+        {
+            "ForeignName": "USDC-WBNB",
+            "Address": "0x172fcD41E0913e95784454622d1c3724f546f849",
+            "Order": "1",
+            "WatchDogDelay": 300
+        }
+    ]
+}

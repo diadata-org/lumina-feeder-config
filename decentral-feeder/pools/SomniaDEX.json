@@ -1,0 +1,28 @@
+{
+    "Pools": [
+        {
+            "ForeignName": "SOMI-USDso",
+            "Address": "0x035De7403eac6872787779CCA7CCF1b4CDb61379",
+            "Order": "0",
+            "WatchDogDelay": 600
+        },
+        {
+            "ForeignName": "USDC.e-USDso",
+            "Address": "0x47fD2f18426f67106DBaC82F6d21D446c5F2120b",
+            "Order": "0",
+            "WatchDogDelay": 600
+        },
+        {
+            "ForeignName": "WBTC-USDso",
+            "Address": "0x25bfF6B7B5E2243424F38E75de7ab03C0522a5EA",
+            "Order": "0",
+            "WatchDogDelay": 600
+        },
+        {
+            "ForeignName": "WETH-USDso",
+            "Address": "0xa936da11B57b50A344e1293AAaE5232885ea2bDE",
+            "Order": "0",
+            "WatchDogDelay": 600
+        }
+    ]
+}

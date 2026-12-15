@@ -1,0 +1,184 @@
+{
+    "Pools": [
+        {
+            "ForeignName": "WETH-USDT",
+            "Address": "0x72331fcb696b0151904c03584b66dc8365bc63f8a144d89a773384e3a579ca73",
+            "Order": "0",
+            "WatchDogDelay": 3600,
+            "Assetvolumes": [
+                {
+                    "Asset": {
+                        "Address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2"
+                    }
+                },
+                {
+                    "Asset": {
+                        "Address": "0xdAC17F958D2ee523a2206206994597C13D831ec7"
+                    }
+                }
+            ]
+        },
+        {
+            "ForeignName": "WETH-USDC",
+            "Address": "0x00b9edc1583bf6ef09ff3a09f6c23ecb57fd7d0bb75625717ec81eed181e22d7",
+            "Order": "0",
+            "WatchDogDelay": 3600,
+            "Assetvolumes": [
+                {
+                    "Asset": {
+                        "Address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2"
+                    }
+                },
+                {
+                    "Asset": {
+                        "Address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+                    }
+                }
+            ]
+        },
+        {
+            "ForeignName": "ETH-PNKSTR",
+            "Address": "0xb32470df3478a67ccc3726297de1e95ecc407b5d0758c83190a04a6c5d6fd1f4",
+            "Order": "1",
+            "WatchDogDelay": 3600,
+            "Assetvolumes": [
+                { 
+                    "Asset": { 
+                        "Address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2" 
+                    } 
+                },
+                {
+                     "Asset": {
+                         "Address": "0xc50673EDb3A7b94E8CAD8a7d4E0cD68864E33eDF" 
+                     } 
+                }
+            ]
+        },
+        {
+            "ForeignName": "ETH-PNKSTR",
+            "Address": "0xbdb0f9c31367485f85e691f638345f3de673a78effaff71ce34bc7ff1d54fddc",
+            "Order": "1",
+            "WatchDogDelay": 3600,
+            "Assetvolumes": [
+                { 
+                    "Asset": { 
+                        "Address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2" 
+                    } 
+                },
+                {
+                     "Asset": {
+                         "Address": "0xc50673EDb3A7b94E8CAD8a7d4E0cD68864E33eDF" 
+                     } 
+                }
+            ]
+        },
+        {
+            "ForeignName": "LRT2-ETH",
+            "Address": "0x65d3edd67f7166c91ec8584eea3a5bf8f03cda0c95f37c2370422d995e0ca29f",
+            "Order": "0",
+            "WatchDogDelay": 3600,
+            "Assetvolumes": [
+                {
+                    "Asset": {
+                        "Address": "0x8F08B70456eb22f6109F57b8fafE862ED28E6040"
+                    }
+                },
+                { 
+                    "Asset": { 
+                        "Address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2" 
+                    } 
+                }
+            ]
+        },
+        {
+            "ForeignName": "SUSDE-USDT",
+            "Address": "0xb20351bcf606dcc3525d2ed36760a86a5dec7423b77d41125bd4a416ba93448b",
+            "Order": "0",
+            "WatchDogDelay": 3600,
+            "Assetvolumes": [
+                {
+                    "Asset": {
+                        "Address": "0x9D39A5DE30e57443BfF2A8307A4256c8797A3497"
+                    }
+                },
+                { 
+                    "Asset": { 
+                        "Address": "0xdAC17F958D2ee523a2206206994597C13D831ec7" 
+                    } 
+                }
+            ]
+        },
+        {
+            "ForeignName": "USDE-USDT",
+            "Address": "0x63bb22f47c7ede6578a25c873e77eb782ec8e4c19778e36ce64d37877b5bd1e7",
+            "Order": "0",
+            "WatchDogDelay": 3600,
+            "Assetvolumes": [
+                {
+                    "Asset": {
+                        "Address": "0x4c9EDD5852cd905f086C759E8383e09bff1E68B3"
+                    }
+                },
+                { 
+                    "Asset": { 
+                        "Address": "0xdAC17F958D2ee523a2206206994597C13D831ec7" 
+                    } 
+                }
+            ]
+        },
+        {
+            "ForeignName": "PYUSD-USDS",
+            "Address": "0xe63e32b2ae40601662f760d6bf5d771057324fbd97784fe1d3717069f7b75d45",
+            "Order": "0",
+            "WatchDogDelay": 3600,
+            "Assetvolumes": [
+                {
+                    "Asset": {
+                        "Address": "0x6c3ea9036406852006290770BEdFcAbA0e23A0e8"
+                    }
+                },
+                { 
+                    "Asset": { 
+                        "Address": "0xdC035D45d973E3EC169d2276DDab16f1e407384F" 
+                    } 
+                }
+            ]
+        },
+        {
+            "ForeignName": "USDC-USDT",
+            "Address": "0x0fb0e40cec3bb23e13abc585958a93c796fbea56955e19a23727a716a0423239",
+            "Order": "2",
+            "WatchDogDelay": 600,
+            "Assetvolumes": [
+                {
+                    "Asset": {
+                        "Address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+                    }
+                },
+                {
+                    "Asset": {
+                        "Address": "0xdAC17F958D2ee523a2206206994597C13D831ec7"
+                    }
+                }
+            ]
+        },
+        {
+            "ForeignName": "USDC-USDT",
+            "Address": "0x2b21c65d9a7dc6926ee330a1c6e5a8037fd81774f3dc066536f800128e39f634",
+            "Order": "2",
+            "WatchDogDelay": 3600,
+            "Assetvolumes": [
+                {
+                    "Asset": {
+                        "Address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+                    }
+                },
+                {
+                    "Asset": {
+                        "Address": "0xdAC17F958D2ee523a2206206994597C13D831ec7"
+                    }
+                }
+            ]
+        }
+    ]
+}

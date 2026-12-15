@@ -1,0 +1,298 @@
+{
+    "Pools": [
+        {
+            "ForeignName": "VUSD-crvUSD",
+            "Address": "0xAFbA5800252530CE71b03Ba2BCa2Dd5aE44a7F3d",
+            "Order": "01",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "frxUSD-crvUSD",
+            "Address": "0x13e12BB0E6A2f1A3d6901a59a9d585e89A6243e1",
+            "Order": "01",
+            "WatchDogDelay": 1200
+        },
+        {
+            "ForeignName": "frxUSD-USDT",
+            "Address": "0xD6937eA8D33B0C21348F36F7895FdE3054bA4927",
+            "Order": "10",
+            "WatchDogDelay": 1200
+        },
+        {
+            "ForeignName": "sUSDe-sUSDS",
+            "Address": "0x3cef1afc0e8324b57293a6e7ce663781bbefbb79",
+            "Order": "10",
+            "WatchDogDelay": 600
+        },
+        {
+            "ForeignName": "DOLA-sUSDS",
+            "Address": "0x8b83c4aa949254895507d09365229bc3a8c7f710",
+            "Order": "10",
+            "WatchDogDelay": 600
+        },
+        {
+            "ForeignName": "sUSDS-frxUSD",
+            "Address": "0x81a2612f6dea269a6dd1f6deab45c5424ee2c4b7",
+            "Order": "10",
+            "WatchDogDelay": 600
+        },
+        {
+            "ForeignName": "USDS-stUSDS",
+            "Address": "0x2c7c98a3b1582d83c43987202aeff638312478ae",
+            "Order": "01",
+            "WatchDogDelay": 600
+        },
+        {
+            "ForeignName": "WETH-stETH",
+            "Address": "0xDC24316b9AE028F1497c275EB9192a3Ea0f67022",
+            "Order": "10",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "DAI-USDC",
+            "Address": "0xbEbc44782C7dB0a1A60Cb6fe97d0b483032FF1C7",
+            "Order": "01",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "DAI-USDT",
+            "Address": "0xbEbc44782C7dB0a1A60Cb6fe97d0b483032FF1C7",
+            "Order": "02",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "USDC-USDT",
+            "Address": "0xbEbc44782C7dB0a1A60Cb6fe97d0b483032FF1C7",
+            "Order": "12",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "USDC-USDT",
+            "Address": "0xbEbc44782C7dB0a1A60Cb6fe97d0b483032FF1C7",
+            "Order": "21",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "WETH-stETH",
+            "Address": "0x21E27a5E5513D6e65C4f830167390997aA84843a",
+            "Order": "01",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "MIM-3Crv",
+            "Address": "0x5a6A4D54456819380173272A5E8E9B9904BdF41B",
+            "Order": "01",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "MIM-3Crv",
+            "Address": "0x5a6A4D54456819380173272A5E8E9B9904BdF41B",
+            "Order": "10",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "WBTC-USDT",
+            "Address": "0xf5f5B97624542D72A9E06f04804Bf81baA15e2B4",
+            "Order": "10",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "WETH-USDT",
+            "Address": "0xf5f5B97624542D72A9E06f04804Bf81baA15e2B4",
+            "Order": "20",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "WBTC-WETH",
+            "Address": "0xf5f5B97624542D72A9E06f04804Bf81baA15e2B4",
+            "Order": "12",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "WETH-WBTC",
+            "Address": "0xf5f5B97624542D72A9E06f04804Bf81baA15e2B4",
+            "Order": "21",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "WBTC-USDC",
+            "Address": "0x7F86Bf177Dd4F3494b841a37e810A34dD56c829B",
+            "Order": "10",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "WETH-USDC",
+            "Address": "0x7F86Bf177Dd4F3494b841a37e810A34dD56c829B",
+            "Order": "20",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "WBTC-WETH",
+            "Address": "0x7F86Bf177Dd4F3494b841a37e810A34dD56c829B",
+            "Order": "12",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "WETH-WBTC",
+            "Address": "0x7F86Bf177Dd4F3494b841a37e810A34dD56c829B",
+            "Order": "21",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "USDC-crvUSD",
+            "Address": "0x4DEcE678ceceb27446b35C672dC7d61F30bAD69E",
+            "Order": "10",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "CRV-cvxCRX",
+            "Address": "0x971add32Ea87f10bD192671630be3BE8A11b8623",
+            "Order": "01",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "CRV-cvxCRV",
+            "Address": "0x971add32Ea87f10bD192671630be3BE8A11b8623",
+            "Order": "10",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "WBTC-USDT",
+            "Address": "0xD51a44d3FaE010294C616388b506AcdA1bfAAE46",
+            "Order": "10",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "WETH-USDT",
+            "Address": "0xD51a44d3FaE010294C616388b506AcdA1bfAAE46",
+            "Order": "20",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "WBTC-WETH",
+            "Address": "0xD51a44d3FaE010294C616388b506AcdA1bfAAE46",
+            "Order": "12",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "WETH-WBTC",
+            "Address": "0xD51a44d3FaE010294C616388b506AcdA1bfAAE46",
+            "Order": "21",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "WETH-CVX",
+            "Address": "0xB576491F1E6e5E62f1d8F26062Ee822B40B0E0d4",
+            "Order": "10",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "USDT-crvUSD",
+            "Address": "0x390f3595bCa2Df7d23783dFd126427CCeb997BF4",
+            "Order": "10",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "crvUSD-WETH",
+            "Address": "0x4eBdF703948ddCEA3B11f675B4D1Fba9d2414A14",
+            "Order": "01",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "crvUSD-CRV",
+            "Address": "0x4eBdF703948ddCEA3B11f675B4D1Fba9d2414A14",
+            "Order": "02",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "CRV-crvUSD",
+            "Address": "0x4eBdF703948ddCEA3B11f675B4D1Fba9d2414A14",
+            "Order": "20",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "CRV-WETH",
+            "Address": "0x4eBdF703948ddCEA3B11f675B4D1Fba9d2414A14",
+            "Order": "21",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "LINK-stLINK",
+            "Address": "0x7E13876B92F1a62C599C231f783f682E96B91761",
+            "Order": "01",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "LINK-stLINK",
+            "Address": "0x7E13876B92F1a62C599C231f783f682E96B91761",
+            "Order": "10",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "FRAX-USDC",
+            "Address": "0xDcEF968d416a41Cdac0ED8702fAC8128A64241A2",
+            "Order": "01",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "WBTC-tBTC",
+            "Address": "0xB7ECB2AA52AA64a717180E030241bC75Cd946726",
+            "Order": "10",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "RAI-3Crv",
+            "Address": "0x618788357D0EBd8A37e763ADab3bc575D54c2C7d",
+            "Order": "01",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "GUSD-3Crv",
+            "Address": "0x4f062658EaAF2C1ccf8C8e36D6824CDf41167956",
+            "Order": "01",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "GUSD-3Crv",
+            "Address": "0x4f062658EaAF2C1ccf8C8e36D6824CDf41167956",
+            "Order": "10",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "FRAX-USDe",
+            "Address": "0x5dc1bf6f1e983c0b21efb003c105133736fa0743",
+            "Order": "01",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "OETH-WETH",
+            "Address": "0xcc7d5785ad5755b6164e21495e07adb0ff11c2a8",
+            "Order": "01",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "OUSD-USDC",
+            "Address": "0x6d18e1a7faeb1f0467a77c0d293872ab685426dc",
+            "Order": "01",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "crvUSD-tBTC",
+            "Address": "0xf1f435b05d255a5dbde37333c0f61da6f69c6127",
+            "Order": "01",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "WETH-weETH",
+            "Address": "0xdb74dfdd3bb46be8ce6c33dc9d82777bcfc3ded5",
+            "Order": "10",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "crvUSD-tBTC",
+            "Address": "0x4f52c3a81e33521e5a9a47fd9d3be475d2279c2e",
+            "Order": "10",
+            "WatchDogDelay": 3600
+        }
+    ]
+}

@@ -1,0 +1,552 @@
+{
+    "ExchangePairs": [
+        {
+            "Pair": "AAVE-USDC",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "AAVE-USDT",
+            "WatchDogDelay": 600
+        },
+        {
+            "Pair": "ADA-USDC",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "ADA-USDT",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "AERO-USDT",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "AIXBT-USDC",
+            "WatchDogDelay": 600
+        },
+        {
+            "Pair": "AMZNON-USDT",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "ANDYETH-USDT",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "APT-USDT",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "APU-USDT",
+            "WatchDogDelay": 3600
+        },
+        {
+            "Pair": "ARB-USDT",
+            "WatchDogDelay": 600
+        },
+        {
+            "Pair": "ASTEROID-USDT",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "ATOM-USDC",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "ATOM-USDT",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "AVAX-USDC",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "AVAX-USDT",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "BANANA-USDT",
+            "WatchDogDelay": 600
+        },
+        {
+            "Pair": "BNB-USDC",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "BNB-USDT",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "BOBO-USDT",
+            "WatchDogDelay": 3600
+        },
+        {
+            "Pair": "BONK-USDT",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "BTC-USDC",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "BTC-USDT",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "CAKE-USDT",
+            "WatchDogDelay": 1800
+        },
+        {
+            "Pair": "CHECK-USDT",
+            "WatchDogDelay": 1800
+        },
+        {
+            "Pair": "COINON-USDT",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "COINX-USDT",
+            "WatchDogDelay": 1800
+        },
+        {
+            "Pair": "COTI-USDT",
+            "WatchDogDelay": 1800
+        },
+        {
+            "Pair": "COTI-USDC",
+            "WatchDogDelay": 3600
+        },
+        {
+            "Pair": "CRCLON-USDT",
+            "WatchDogDelay": 1800
+        },
+        {
+            "Pair": "CRV-USDC",
+            "WatchDogDelay": 1800
+        },
+        {
+            "Pair": "CRV-USDT",
+            "WatchDogDelay": 1800
+        },
+        {
+            "Pair": "DEGEN-USDT",
+            "WatchDogDelay": 1800
+        },
+        {
+            "Pair": "DOGE-USDC",
+            "WatchDogDelay": 1800
+        },
+        {
+            "Pair": "DOGE-USDT",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "DOT-USDC",
+            "WatchDogDelay": 1800
+        },
+        {
+            "Pair": "DOT-USDT",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "DYDX-USDT",
+            "WatchDogDelay": 1800
+        },
+        {
+            "Pair": "ENA-USDC",
+            "WatchDogDelay": 1800
+        },
+        {
+            "Pair": "ENA-USDT",
+            "WatchDogDelay": 600
+        },
+        {
+            "Pair": "ETH-USDC",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "ETH-USDT",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "FAI-USDT",
+            "WatchDogDelay": 600
+        },
+        {
+            "Pair": "FARTCOIN-USDT",
+            "WatchDogDelay": 1800
+        },
+        {
+            "Pair": "FET-USDC",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "FET-USDT",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "FIL-USDC",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "FIL-USDT",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "FLOKI-USDT",
+            "WatchDogDelay": 600
+        },
+        {
+            "Pair": "GOOGLON-USDT",
+            "WatchDogDelay": 600
+        },
+        {
+            "Pair": "GRT-USDT",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "HYPE-USDT",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "IAUON-USDT",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "ICP-USDT",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "KAITO-USDC",
+            "WatchDogDelay": 600
+        },
+        {
+            "Pair": "KAS-USDC",
+            "WatchDogDelay": 1200
+        },
+        {
+            "Pair": "KAS-USDT",
+            "WatchDogDelay": 600
+        },
+        {
+            "Pair": "KERNEL-USDT",
+            "WatchDogDelay": 600
+        },
+        {
+            "Pair": "KTA-USDT",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "LDO-USDT",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "LTC-USDT",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "LWOLF-USDT",
+            "WatchDogDelay": 600
+        },
+        {
+            "Pair": "LYX-USDT",
+            "WatchDogDelay": 1800
+        },
+        {
+            "Pair": "MOG-USDT",
+            "WatchDogDelay": 600
+        },
+        {
+            "Pair": "MON-USDT",
+            "WatchDogDelay": 3600
+        },
+        {
+            "Pair": "MSTRON-USDT",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "NEAR-USDC",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "NEAR-USDT",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "NEIROCTO-USDT",
+            "WatchDogDelay": 600
+        },
+        {
+            "Pair": "NOCK-USDT",
+            "WatchDogDelay": 3600
+        },
+        {
+            "Pair": "NPC-USDC",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "NPC-USDT",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "NVDAON-USDT",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "NVDAX-USDT",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "OP-USDC",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "OP-USDT",
+            "WatchDogDelay": 600
+        },
+        {
+            "Pair": "GOLD(PAXG)-USDT",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "GOLD(PAXG)-USDC",
+            "WatchDogDelay": 3600
+        },
+        {
+            "Pair": "PENDLE-USDT",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "PIN-USDT",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "PLUME-USDC",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "PLUME-USDT",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "POL-USDT",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "PRO-USDT",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "QQQON-USDT",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "RAIN-USDT",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "RENDER-USDC",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "RENDER-USDT",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "SAND-USDT",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "SEI-USDT",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "SERV-USDT",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "SHIB-USDC",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "SHIB-USDT",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "SKI-USDT",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "SKY-USDT",
+            "WatchDogDelay": 2400
+        },
+        {
+            "Pair": "SNX-USDT",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "SOL-USDC",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "SOL-USDT",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "SOMI-USDT",
+            "WatchDogDelay": 3600
+        },
+        {
+            "Pair": "SPA-USDT",
+            "WatchDogDelay": 1200
+        },
+        {
+            "Pair": "SPX-USDT",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "SPYON-USDT",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "STETH-USDT",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "STRK-USDT",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "STX-USDT",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "SUI-USDC",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "SUI-USDT",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "SYRUP-USDT",
+            "WatchDogDelay": 3600
+        },
+        {
+            "Pair": "TIA-USDC",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "TIA-USDT",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "TIBBIR-USDT",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "TRX-USDC",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "TRX-USDT",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "TSLAON-USDT",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "TURBO-USDC",
+            "WatchDogDelay": 600
+        },
+        {
+            "Pair": "TURBO-USDT",
+            "WatchDogDelay": 600
+        },
+        {
+            "Pair": "UNI-USDC",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "UNI-USDT",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "UNIT0-USDT",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "USDC-USDT",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "USDP-USDT",
+            "WatchDogDelay": 300
+        },
+        {
+            "Pair": "VIRTUAL-USDT",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "VVV-USDT",
+            "WatchDogDelay": 600
+        },
+        {
+            "Pair": "WBTC-USDC",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "WIF-USDC",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "WIF-USDT",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "WLD-USDT",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "WMTX-USDT",
+            "WatchDogDelay": 3600
+        },
+        {
+            "Pair": "XFI-USDT",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "XLM-USDC",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "XLM-USDT",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "XRP-USDC",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "XRP-USDT",
+            "WatchDogDelay": 900
+        },
+        {
+            "Pair": "XVG-USDT",
+            "WatchDogDelay": 3600
+        },
+        {
+            "Pair": "ZEC-USDT",
+            "WatchDogDelay": 1800
+        },
+        {
+            "Pair": "ZORA-USDT",
+            "WatchDogDelay": 3600
+        },
+        {
+            "Pair": "ZRO-USDT",
+            "WatchDogDelay": 900
+        }
+    ]
+}

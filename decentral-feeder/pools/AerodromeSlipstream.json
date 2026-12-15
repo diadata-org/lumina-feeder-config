@@ -1,0 +1,82 @@
+{
+    "Pools": [
+        {
+            "ForeignName": "SYND-WETH",
+            "Address": "0x50f8f7ffbd70c6c87b1668eee4e03f5ac057de3f",
+            "Order": "0",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "WETH-AERO",
+            "Address": "0x82321f3beb69f503380d6b233857d5c43562e2d0",
+            "Order": "1",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "WETH-cbBTC",
+            "Address": "0x70acdf2ad0bf2402c957154f944c19ef4e1cbae1",
+            "Order": "1",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "USDC-cbBTC",
+            "Address": "0x4e962bb3889bf030368f56810a9c96b83cb3e778",
+            "Order": "1",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "USDC-AERO",
+            "Address": "0xbe00ff35af70e8415d0eb605a286d8a45466a4c1",
+            "Order": "1",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "WETH-VVV",
+            "Address": "0x7ec6c9d993d9832aa654593f2dbc21303650bc6c",
+            "Order": "1",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "cbETH-WETH",
+            "Address": "0x47cA96Ea59C13F72745928887f84C9F52C3D7348",
+            "Order": "0",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "WETH-BRETT",
+            "Address": "0x4e829f8a5213c42535ab84aa40bd4adcce9cba02",
+            "Order": "1",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "CBLTC-CBBTC",
+            "Address": "0x6044c817e55a03dadc5f6b8b7045af1985ae90fa",
+            "Order": "0",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "ZEN-WETH",
+            "Address": "0x0392b12a1ceb0cd13af5ea448cf5586ea609852d",
+            "Order": "0",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "KVCM-USDC",
+            "Address": "0x5aadacac0dededd534990ddc0ea6565d104b48de",
+            "Order": "0",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "WETH-SUPEROETHB",
+            "Address": "0x6446021F4E396dA3df4235C62537431372195D38",
+            "Order": "1",
+            "WatchDogDelay": 3600
+        },
+        {
+            "ForeignName": "WETH-TIBBIR",
+            "Address": "0x0f664affb82f074937d5cfcd61b97f3f32d5dc50",
+            "Order": "1",
+            "WatchDogDelay": 3600
+        }
+    ]
+}

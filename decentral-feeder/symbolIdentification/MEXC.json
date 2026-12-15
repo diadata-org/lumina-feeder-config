@@ -1,0 +1,879 @@
+{
+    "Tokens": [
+        {
+            "Symbol": "AAVE",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0x7Fc66500c84A76Ad7e9c93437bFc5Ac33E2DDaE9",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "ADA",
+            "Exchange": "MEXC",
+            "Blockchain": "Cardano",
+            "Address": "0x0000000000000000000000000000000000000000",
+            "Decimals": 6
+        },
+        {
+            "Symbol": "AERO",
+            "Exchange": "MEXC",
+            "Blockchain": "Base",
+            "Address": "0x940181a94A35A4569E4529A3CDfB74e38FD98631",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "AIXBT",
+            "Exchange": "MEXC",
+            "Blockchain": "Base",
+            "Address": "0x4F9Fd6Be4a90f2620860d680c0d4d5Fb53d1A825",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "AMZNON",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0xbb8774FB97436d23d74C1b882E8E9A69322cFD31",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "ANDYETH",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0x68BbEd6A47194EFf1CF514B50Ea91895597fc91E",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "APT",
+            "Exchange": "MEXC",
+            "Blockchain": "Aptos",
+            "Address": "0x1::aptos_coin::AptosCoin",
+            "Decimals": 8
+        },
+        {
+            "Symbol": "APU",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0x594DaaD7D77592a2b97b725A7AD59D7E188b5bFa",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "AR",
+            "Exchange": "MEXC",
+            "Blockchain": "Arweave",
+            "Address": "0x0000000000000000000000000000000000000000",
+            "Decimals": 0
+        },
+        {
+            "Symbol": "ARB",
+            "Exchange": "MEXC",
+            "Blockchain": "Arbitrum",
+            "Address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "ASTEROID",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0xf280B16EF293D8e534e370794ef26bF312694126",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "ATOM",
+            "Exchange": "MEXC",
+            "Blockchain": "Cosmos",
+            "Address": "0x0000000000000000000000000000000000000000",
+            "Decimals": 6
+        },
+        {
+            "Symbol": "AVAX",
+            "Exchange": "MEXC",
+            "Blockchain": "Avalanche",
+            "Address": "0x0000000000000000000000000000000000000000",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "BANANA",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0x38E68A37E401F7271568CecaAc63c6B1e19130B4",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "BNB",
+            "Exchange": "MEXC",
+            "Blockchain": "BinanceSmartChain",
+            "Address": "0x0000000000000000000000000000000000000000",
+            "Decimals": 8
+        },
+        {
+            "Symbol": "BOBO",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0xB90B2A35C65dBC466b04240097Ca756ad2005295",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "BONK",
+            "Exchange": "MEXC",
+            "Blockchain": "Solana",
+            "Address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+            "Decimals": 5
+        },
+        {
+            "Symbol": "BTC",
+            "Exchange": "MEXC",
+            "Blockchain": "Bitcoin",
+            "Address": "0x0000000000000000000000000000000000000000",
+            "Decimals": 8
+        },
+        {
+            "Symbol": "CAKE",
+            "Exchange": "MEXC",
+            "Blockchain": "BinanceSmartChain",
+            "Address": "0x0E09FaBB73Bd3Ade0a17ECC321fD13a19e81cE82",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "CHECK",
+            "Exchange": "MEXC",
+            "Blockchain": "Base",
+            "Address": "0x9126236476eFBA9Ad8aB77855c60eB5BF37586Eb",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "COINON",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0xF042cfa86cf1D598a75Bdb55c3507a1F39f9493b",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "COINX",
+            "Exchange": "MEXC",
+            "Blockchain": "Solana",
+            "Address": "Xs7ZdzSHLU9ftNJsii5fCeJhoRWSC32SQGzGQtePxNu",
+            "Decimals": 8
+        },
+        {
+            "Symbol": "COTI",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0xDDB3422497E61e13543BeA06989C0789117555c5",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "CRCLON",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0x3632DEa96A953C11dac2f00b4A05a32CD1063fAE",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "CRV",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0xD533a949740bb3306d119CC777fa900bA034cd52",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "CULT",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0x0000000000c5dc95539589fbD24BE07c6C14eCa4",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "DAI",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0x6B175474E89094C44Da98b954EedeAC495271d0F",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "DEGEN",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0xfee293840D23B0B2De8C55e1Cf7A9F01C157767c",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "DOGE",
+            "Exchange": "MEXC",
+            "Blockchain": "Dogechain",
+            "Address": "0x0000000000000000000000000000000000000000",
+            "Decimals": 8
+        },
+        {
+            "Symbol": "DOGINME",
+            "Exchange": "MEXC",
+            "Blockchain": "Base",
+            "Address": "0x6921B130D297cc43754afba22e5EAc0FBf8Db75b",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "DOT",
+            "Exchange": "MEXC",
+            "Blockchain": "Polkadot",
+            "Address": "0x0000000000000000000000000000000000000000",
+            "Decimals": 10
+        },
+        {
+            "Symbol": "DYDX",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0x92D6C1e31e14520e676a687F0a93788B716BEff5",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "ENA",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0x57e114B691Db790C35207b2e685D4A43181e6061",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "ENS",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0xC18360217D8F7Ab5e7c516566761Ea12Ce7F9D72",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "ETH",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0x0000000000000000000000000000000000000000",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "FAI",
+            "Exchange": "MEXC",
+            "Blockchain": "Base",
+            "Address": "0xb33Ff54b9F7242EF1593d2C9Bcd8f9df46c77935",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "FARTCOIN",
+            "Exchange": "MEXC",
+            "Blockchain": "Solana",
+            "Address": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+            "Decimals": 6
+        },
+        {
+            "Symbol": "FET",
+            "Exchange": "MEXC",
+            "Blockchain": "Fetch",
+            "Address": "0x0000000000000000000000000000000000000000",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "FIL",
+            "Exchange": "MEXC",
+            "Blockchain": "Filecoin",
+            "Address": "0x0000000000000000000000000000000000000000",
+            "Decimals": 8
+        },
+        {
+            "Symbol": "FLOKI",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0xcf0C122c6b73ff809C693DB761e7BaeBe62b6a2E",
+            "Decimals": 9
+        },
+        {
+            "Symbol": "FLOW",
+            "Exchange": "MEXC",
+            "Blockchain": "Flow",
+            "Address": "0x0000000000000000000000000000000000000000",
+            "Decimals": 0
+        },
+        {
+            "Symbol": "FTM",
+            "Exchange": "MEXC",
+            "Blockchain": "Fantom",
+            "Address": "0x0000000000000000000000000000000000000000",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "GOOGLON",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0xbA47214eDd2bb43099611b208f75E4b42FDcfEDc",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "GRT",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0xc944E90C64B2c07662A292be6244BDf05Cda44a7",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "HYPE",
+            "Exchange": "MEXC",
+            "Blockchain": "Hyperliquid",
+            "Address": "0x0d01dc56dcaaca66ad901c959b4011ec",
+            "Decimals": 8
+        },
+        {
+            "Symbol": "IAUON",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0x4f0CA3df1c2e6b943cf82E649d576ffe7B2fABCF",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "ICP",
+            "Exchange": "MEXC",
+            "Blockchain": "InternetComputer",
+            "Address": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+            "Decimals": 8
+        },
+        {
+            "Symbol": "KAITO",
+            "Exchange": "MEXC",
+            "Blockchain": "Base",
+            "Address": "0x98d0baa52b2D063E780DE12F615f963Fe8537553",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "KAS",
+            "Exchange": "MEXC",
+            "Blockchain": "Kaspa",
+            "Address": "0x0000000000000000000000000000000000000000",
+            "Decimals": 8
+        },
+        {
+            "Symbol": "KERNEL",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0x3f80B1c54Ae920Be41a77f8B902259D48cf24cCf",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "KTA",
+            "Exchange": "MEXC",
+            "Blockchain": "Base",
+            "Address": "0xc0634090F2Fe6c6d75e61Be2b949464aBB498973",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "LDO",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0x5A98FcBEA516Cf06857215779Fd812CA3beF1B32",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "LTC",
+            "Exchange": "MEXC",
+            "Blockchain": "Litecoin",
+            "Address": "0x0000000000000000000000000000000000000000",
+            "Decimals": 8
+        },
+        {
+            "Symbol": "LWOLF",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0x67466BE17df832165F8C80a5A120CCc652bD7E69",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "LYX",
+            "Exchange": "MEXC",
+            "Blockchain": "Lukso",
+            "Address": "0x0000000000000000000000000000000000000000",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "MKR",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0x9f8F72aA9304c8B593d555F12eF6589cC3A579A2",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "MNT",
+            "Exchange": "MEXC",
+            "Blockchain": "Mantle",
+            "Address": "0xDeadDeAddeAddEAddeadDEaDDEAdDeaDDeAD0000",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "MOG",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0xaaeE1A9723aaDB7afA2810263653A34bA2C21C7a",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "MON",
+            "Exchange": "MEXC",
+            "Blockchain": "Monad",
+            "Address": "0x0000000000000000000000000000000000000000",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "MOVR",
+            "Exchange": "MEXC",
+            "Blockchain": "Moonriver",
+            "Address": "0x0000000000000000000000000000000000000000",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "MSTRON",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0xCabD955322dfbf94C084929ac5E9Eca3fEB5556F",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "NEAR",
+            "Exchange": "MEXC",
+            "Blockchain": "NEAR",
+            "Address": "0x0000000000000000000000000000000000000000",
+            "Decimals": 0
+        },
+        {
+            "Symbol": "NEIROCTO",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0x812Ba41e071C7b7fA4EBcFB62dF5F45f6fA853Ee",
+            "Decimals": 9
+        },
+        {
+            "Symbol": "NOCK",
+            "Exchange": "MEXC",
+            "Blockchain": "Base",
+            "Address": "0x9B5E262cF9bb04869ab40b19AF91D2dc85761722",
+            "Decimals": 16
+        },
+        {
+            "Symbol": "NPC",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0x8eD97a637A790Be1feff5e888d43629dc05408F6",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "NVDAON",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0x2D1F7226Bd1F780AF6B9A49DCC0aE00E8Df4bDEE",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "NVDAX",
+            "Exchange": "MEXC",
+            "Blockchain": "Solana",
+            "Address": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+            "Decimals": 8
+        },
+        {
+            "Symbol": "OMG",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0xd26114cd6EE289AccF82350c8d8487fedB8A0C07",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "ONDO",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0xfAbA6f8e4a5E8Ab82F62fe7C39859FA577269BE3",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "OP",
+            "Exchange": "MEXC",
+            "Blockchain": "Optimism",
+            "Address": "0x4200000000000000000000000000000000000042",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "GOLD(PAXG)",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0x45804880De22913dAFE09f4980848ECE6EcbAf78",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "PENDLE",
+            "Exchange": "MEXC",
+            "Blockchain": "Arbitrum",
+            "Address": "0x0c880f6761F1af8d9Aa9C466984b80DAb9a8c9e8",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "PIN",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0x2e44f3f609ff5aA4819B323FD74690f07C3607c4",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "PLUME",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0x4C1746A800D224393fE2470C70A35717eD4eA5F1",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "POL",
+            "Exchange": "MEXC",
+            "Blockchain": "Polygon",
+            "Address": "0x0000000000000000000000000000000000001010",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "PRIME",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0xb23d80f5FefcDDaa212212F028021B41DEd428CF",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "PRO",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0x226bb599a12C826476e3A771454697EA52E9E220",
+            "Decimals": 8
+        },
+        {
+            "Symbol": "QQQON",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0x0e397938C1Aa0680954093495B70A9F5e2249aBa",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "RAIN",
+            "Exchange": "MEXC",
+            "Blockchain": "Arbitrum",
+            "Address": "0x25118290e6A5f4139381D072181157035864099d",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "RENDER",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0x6De037ef9aD2725EB40118Bb1702EBb27e4Aeb24",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "SAND",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0x3845badAde8e6dFF049820680d1F14bD3903a5d0",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "SEI",
+            "Exchange": "MEXC",
+            "Blockchain": "Sei",
+            "Address": "0x0000000000000000000000000000000000000000",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "SERV",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0x40e3d1A4B2C47d9AA61261F5606136ef73E28042",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "SHIB",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0x95aD61b0a150d79219dCF64E1E6Cc01f0B64C4cE",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "SKI",
+            "Exchange": "MEXC",
+            "Blockchain": "Base",
+            "Address": "0x768BE13e1680b5ebE0024C42c896E3dB59ec0149",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "SKY",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0x56072C95FAA701256059aa122697B133aDEd9279",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "SNX",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0xC011a73ee8576Fb46F5E1c5751cA3B9Fe0af2a6F",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "SOL",
+            "Exchange": "MEXC",
+            "Blockchain": "Solana",
+            "Address": "0x0000000000000000000000000000000000000000",
+            "Decimals": 9
+        },
+        {
+            "Symbol": "SOMI",
+            "Exchange": "MEXC",
+            "Blockchain": "Somnia",
+            "Address": "0x0000000000000000000000000000000000000000",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "SPA",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0xB4A3B0Faf0Ab53df58001804DdA5Bfc6a3D59008",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "SPX",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0xE0f63A424a4439cBE457D80E4f4b51aD25b2c56C",
+            "Decimals": 8
+        },
+        {
+            "Symbol": "SPYON",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0xFeDC5f4a6c38211c1338aa411018DFAf26612c08",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "STETH",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0xae7ab96520DE3A18E5e111B5EaAb095312D7fE84",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "STG",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0xAf5191B0De278C7286d6C7CC6ab6BB8A73bA2Cd6",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "STORJ",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0xB64ef51C888972c908CFacf59B47C1AfBC0Ab8aC",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "STRK",
+            "Exchange": "MEXC",
+            "Blockchain": "Starknet",
+            "Address": "0x4718f5a0fc34cc1af16a1cdee98ffb20c31f5cd61d6ab07201858f4287c938d",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "STX",
+            "Exchange": "MEXC",
+            "Blockchain": "Stacks",
+            "Address": "0x0000000000000000000000000000000000000000",
+            "Decimals": 6
+        },
+        {
+            "Symbol": "SUI",
+            "Exchange": "MEXC",
+            "Blockchain": "Sui",
+            "Address": "0x2::sui::SUI",
+            "Decimals": 9
+        },
+        {
+            "Symbol": "SUSHI",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0x6B3595068778DD592e39A122f4f5a5cF09C90fE2",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "SYRUP",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0x643C4E15d7d62Ad0aBeC4a9BD4b001aA3Ef52d66",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "TANSSI",
+            "Exchange": "MEXC",
+            "Blockchain": "Tanssi",
+            "Address": "0x553F4cB7256D8fC038E91d36Cb63fa7C13b624AB",
+            "Decimals": 12
+        },
+        {
+            "Symbol": "TIA",
+            "Exchange": "MEXC",
+            "Blockchain": "Osmosis",
+            "Address": "ibc/D79E7D83AB399BFFF93433E54FAA480C191248FC556924A2A8351AE2638B3877",
+            "Decimals": 6
+        },
+        {
+            "Symbol": "TIBBIR",
+            "Exchange": "MEXC",
+            "Blockchain": "Base",
+            "Address": "0xA4A2E2ca3fBfE21aed83471D28b6f65A233C6e00",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "TRX",
+            "Exchange": "MEXC",
+            "Blockchain": "Tron",
+            "Address": "0x0000000000000000000000000000000000000000",
+            "Decimals": 6
+        },
+        {
+            "Symbol": "TSLAON",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0xf6b1117ec07684D3958caD8BEb1b302bfD21103f",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "TURBO",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0xA35923162C49cF95e6BF26623385eb431ad920D3",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "UNI",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "UNIT0",
+            "Exchange": "MEXC",
+            "Blockchain": "Waves",
+            "Address": "GjwAHMjqWzYR4LgoNy91CxUKAGJN79h2hseZoae4nU8t",
+            "Decimals": 8
+        },
+        {
+            "Symbol": "USDC",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+            "Decimals": 6
+        },
+        {
+            "Symbol": "USDP",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0x8E870D67F660D95d5be530380D0eC0bd388289E1",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "USDT",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+            "Decimals": 6
+        },
+        {
+            "Symbol": "VIRTUAL",
+            "Exchange": "MEXC",
+            "Blockchain": "Base",
+            "Address": "0x0b3e328455c4059EEb9e3f84b5543F74E24e7E1b",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "VVV",
+            "Exchange": "MEXC",
+            "Blockchain": "Base",
+            "Address": "0xacfE6019Ed1A7Dc6f7B508C02d1b04ec88cC21bf",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "WBTC",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599",
+            "Decimals": 8
+        },
+        {
+            "Symbol": "WIF",
+            "Exchange": "MEXC",
+            "Blockchain": "Solana",
+            "Address": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "WLD",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0x163f8C2467924be0ae7B5347228CABF260318753",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "WMTX",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0xDBB5Cf12408a3Ac17d668037Ce289f9eA75439D7",
+            "Decimals": 6
+        },
+        {
+            "Symbol": "XFI",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0xAA186f737E9CDEa10e4C0de07f452769B32E2f73",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "XLM",
+            "Exchange": "MEXC",
+            "Blockchain": "Stellar",
+            "Address": "0x0000000000000000000000000000000000000000",
+            "Decimals": 8
+        },
+        {
+            "Symbol": "XRP",
+            "Exchange": "MEXC",
+            "Blockchain": "Ripple",
+            "Address": "0x0000000000000000000000000000000000000000",
+            "Decimals": 6
+        },
+        {
+            "Symbol": "XVG",
+            "Exchange": "MEXC",
+            "Blockchain": "Verge",
+            "Address": "0x0000000000000000000000000000000000000000",
+            "Decimals": 6
+        },
+        {
+            "Symbol": "YFI",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0x0bc529c00C6401aEF6D220BE8C6Ea1667F6Ad93e",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "ZEC",
+            "Exchange": "MEXC",
+            "Blockchain": "Zcash",
+            "Address": "0x0000000000000000000000000000000000000000",
+            "Decimals": 8
+        },
+        {
+            "Symbol": "ZORA",
+            "Exchange": "MEXC",
+            "Blockchain": "Base",
+            "Address": "0x1111111111166b7FE7bd91427724B487980aFc69",
+            "Decimals": 18
+        },
+        {
+            "Symbol": "ZRO",
+            "Exchange": "MEXC",
+            "Blockchain": "Ethereum",
+            "Address": "0x6985884C4392D348587B19cb9eAAf157F13271cd",
+            "Decimals": 18
+        }
+    ]
+}
