@@ -29,6 +29,13 @@
             "Decimals": 18
         },
         {
+            "Symbol": "ALPH",
+            "Exchange": "MEXC",
+            "Blockchain": "Alephium",
+            "Address": "0x0000000000000000000000000000000000000000",
+            "Decimals": 18
+        },
+        {
             "Symbol": "AMZNON",
             "Exchange": "MEXC",
             "Blockchain": "Ethereum",
