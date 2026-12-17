@@ -13,6 +13,10 @@
             "WatchDogDelay": 300
         },
         {
+            "Pair": "ALPH-USDT",
+            "WatchDogDelay": 3600
+        },
+        {
             "Pair": "AMZNON-USDT",
             "WatchDogDelay": 2700
         },
