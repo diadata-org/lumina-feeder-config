@@ -19,12 +19,6 @@
             "WatchDogDelay": 1200
         },
         {
-            "ForeignName": "sUSDe-sUSDS",
-            "Address": "0x3cef1afc0e8324b57293a6e7ce663781bbefbb79",
-            "Order": "10",
-            "WatchDogDelay": 600
-        },
-        {
             "ForeignName": "DOLA-sUSDS",
             "Address": "0x8b83c4aa949254895507d09365229bc3a8c7f710",
             "Order": "10",
