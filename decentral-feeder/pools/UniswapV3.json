@@ -31,12 +31,6 @@
             "WatchDogDelay": 600
         },
         {
-            "ForeignName": "WETH-SPX",
-            "Address": "0x7c706586679af2ba6d1a9fc2da9c6af59883fdd3",
-            "Order": "1",
-            "WatchDogDelay": 600
-        },
-        {
             "ForeignName": "REKT-WETH",
             "Address": "0xf12533a96712133d9bb97c24de5bcf52f48851bd",
             "Order": "0",
@@ -49,20 +43,8 @@
             "WatchDogDelay": 600
         },
         {
-            "ForeignName": "BITCOIN-WETH",
-            "Address": "0x0c30062368eefb96bf3ade1218e685306b8e89fa",
-            "Order": "0",
-            "WatchDogDelay": 600
-        },
-        {
             "ForeignName": "CULT-WETH",
             "Address": "0xc4ce8e63921b8b6cbdb8fcb6bd64cc701fb926f2",
-            "Order": "0",
-            "WatchDogDelay": 600
-        },
-        {
-            "ForeignName": "PEAS-WETH",
-            "Address": "0x44C95bf226A6A1385beacED2bb3328D6aFb044a3",
             "Order": "0",
             "WatchDogDelay": 600
         },
@@ -203,12 +185,6 @@
             "Address": "0xa3f558aebAecAf0e11cA4b2199cC5Ed341edfd74",
             "Order": "0",
             "WatchDogDelay": 1800
-        },
-        {
-            "ForeignName": "WBTC-USDC",
-            "Address": "0x9a772018FbD77fcD2d25657e5C547BAfF3Fd7D16",
-            "Order": "0",
-            "WatchDogDelay": 600
         },
         {
             "ForeignName": "DAI-WETH",
