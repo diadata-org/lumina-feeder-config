@@ -19,12 +19,6 @@
             "WatchDogDelay": 3600
         },
         {
-            "ForeignName": "WETH-VVV",
-            "Address": "0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce",
-            "Order": "1",
-            "WatchDogDelay": 3600
-        },
-        {
             "ForeignName": "USDC-NOCK",
             "Address": "0x85f1aa3a70fedd1c52705c15baed143e675cd626",
             "Order": "1",

@@ -49,12 +49,6 @@
             "WatchDogDelay": 600
         },
         {
-            "ForeignName": "BOBO-WETH",
-            "Address": "0xe945683b3462d2603a18bdfbb19261c6a4f03ad1",
-            "Order": "0",
-            "WatchDogDelay": 600
-        },
-        {
             "ForeignName": "Neiro-WETH",
             "Address": "0xc555d55279023e732ccd32d812114caf5838fd46",
             "Order": "0",
@@ -115,12 +109,6 @@
             "WatchDogDelay": 600
         },
         {
-            "ForeignName": "UNI-WETH",
-            "Address": "0xd3d2E2692501A5c9Ca623199D38826e513033a17",
-            "Order": "0",
-            "WatchDogDelay": 600
-        },
-        {
             "ForeignName": "LINK-WETH",
             "Address": "0xa2107FA5B38d9bbd2C461D6EDf11B11A50F6b974",
             "Order": "0",
@@ -143,12 +131,6 @@
             "Address": "0x180efc1349a69390ade25667487a826164c9c6e4",
             "Order": "0",
             "WatchDogDelay": 3600
-        },
-        {
-            "ForeignName": "SERV-WETH",
-            "Address": "0xB771f724C504b329623B0ce9199907137670600E",
-            "Order": "0",
-            "WatchDogDelay": 600
         }
     ]
 }

@@ -49,12 +49,6 @@
             "WatchDogDelay": 3600
         },
         {
-            "ForeignName": "PRIME-WETH",
-            "Address": "0x0c8fed5dd65542ca5f0add1acab14c2e470c9110",
-            "Order": "0",
-            "WatchDogDelay": 3600
-        },
-        {
             "ForeignName": "CLANKER-WETH",
             "Address": "0xc1a6fbedae68e1472dbb91fe29b51f7a0bd44f97",
             "Order": "0",
