@@ -31,9 +31,9 @@
             "WatchDogDelay": 3600
         },
         {
-            "ForeignName": "ZEN-WETH",
+            "ForeignName": "WETH-ZEN",
             "Address": "0x0392b12a1ceb0cd13af5ea448cf5586ea609852d",
-            "Order": "0",
+            "Order": "1",
             "WatchDogDelay": 3600
         },
         {

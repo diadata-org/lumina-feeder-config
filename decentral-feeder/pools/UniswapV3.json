@@ -31,9 +31,9 @@
             "WatchDogDelay": 600
         },
         {
-            "ForeignName": "REKT-WETH",
+            "ForeignName": "WETH-REKT",
             "Address": "0xf12533a96712133d9bb97c24de5bcf52f48851bd",
-            "Order": "0",
+            "Order": "1",
             "WatchDogDelay": 600
         },
         {
@@ -223,9 +223,9 @@
             "WatchDogDelay": 3600
         },
         {
-            "ForeignName": "WEETH-WETH",
+            "ForeignName": "WETH-WEETH",
             "Address": "0x202a6012894ae5c288ea824cbc8a9bfb26a49b93",
-            "Order": "0",
+            "Order": "1",
             "WatchDogDelay": 3600
         },
         {
