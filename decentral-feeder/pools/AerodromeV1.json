@@ -19,21 +19,21 @@
             "WatchDogDelay": 3600
         },
         {
-            "ForeignName": "KTA-WETH",
+            "ForeignName": "WETH-KTA",
             "Address": "0xd9edc75a3a797ec92ca370f19051babebfb2edee",
-            "Order": "0",
+            "Order": "1",
             "WatchDogDelay": 3600
         },
         {
-            "ForeignName": "KLIMA-WETH",
+            "ForeignName": "WETH-KLIMA",
             "Address": "0xb37642e87613d8569fd8ec80888ea6c63684e79e",
-            "Order": "0",
+            "Order": "1",
             "WatchDogDelay": 3600
         },
         {
-            "ForeignName": "FAI-WETH",
+            "ForeignName": "WETH-FAI",
             "Address": "0x5447f7fe76894d98753a0a6d69b9cb840037c13d",
-            "Order": "0",
+            "Order": "1",
             "WatchDogDelay": 3600
         },
         {
